@@ -9,7 +9,7 @@
 > Richardson, H., Lisandrelli, G., Riobueno-Naylor, A., & Saxe, R. (2023). *MRI data of 3-12 year old children and adults during viewing of a short animated film* (Version 1.1.1) [Data set]. OpenNeuro. [https://doi.org/10.18112/openneuro.ds000228.v1.1.1](https://doi.org/10.18112/openneuro.ds000228.v1.1.1)
 ## Slides
 
-The slides in [FSL_Slides](FSL_Slides) are not my own work. I downloaded them from the free materials of the [FSL Course](https://open.win.ox.ac.uk/pages/fslcourse/website/) (University of Oxford). All credit goes to the FSL team. See the [FSL website](https://fsl.fmrib.ox.ac.uk/fsl/docs/) for documentation.
+The slides in [FSL_Slides](FSL_Slides). I downloaded them from the free materials of the [FSL Course](https://open.win.ox.ac.uk/pages/fslcourse/website/) (University of Oxford). See the [FSL website](https://fsl.fmrib.ox.ac.uk/fsl/docs/) for documentation.
 
 | Slides | Main content |
 |---|---|
