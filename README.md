@@ -45,3 +45,7 @@ Each preprocessing step has a Python version (Jupyter notebook with nipype + nil
 | Registration | [Registration_fMri.ipynb](Python/fMRI_Prep/Registration_fMri.ipynb) | [reg_fMRI.sh](Bash/fMRI_prep/reg_fMRI.sh) | Registers the fMRI to the T1w with epi_reg (BBR), combines it with the T1w → MNI warp and moves the fMRI into MNI space. |
 | Smoothing | [Smoothing.ipynb](Python/fMRI_Prep/Smoothing.ipynb) | [Smoothing_fMRI.sh](Bash/fMRI_prep/Smoothing_fMRI.sh) | Smooths each volume with a 5 mm FWHM Gaussian and masks out everything outside the brain. |
 | Temporal filtering | [temporal_filtering.ipynb](Python/fMRI_Prep/temporal_filtering.ipynb) | [TimeFilter_fMRI.sh](Bash/fMRI_prep/TimeFilter_fMRI.sh) | Removes slow drifts with a 100 s high-pass filter and adds the mean back. |
+
+## Support
+
+Please address any questions about the manuscript, analyses or code to Matteo Kostner
