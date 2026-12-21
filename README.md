@@ -48,4 +48,4 @@ Each preprocessing step has a Python version (Jupyter notebook with nipype + nil
 
 ## Support
 
-Please address any questions about the manuscript, analyses or code to [Matteo Kostner](mailto:kostneracademia@gmail.com)
+Please address any questions about the preprocessing to [Matteo Kostner](mailto:kostneracademia@gmail.com)
